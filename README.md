@@ -1,0 +1,1 @@
+This repository is for the Pratice Assignment(Week 2) from class 502094 - Software Deployment, Operations And Maintenance, aiming to understanding Git commits, tags and rollback identification.
